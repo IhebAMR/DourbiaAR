@@ -1,0 +1,2 @@
+/home/iheb_amri/Downloads/AR mobile test 2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt
+/home/iheb_amri/Downloads/AR mobile test 2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

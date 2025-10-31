@@ -1,0 +1,5 @@
+/home/iheb_amri/Videos/AR mobile test 2/.utmp/RelWithDebInfo/5e575s56/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/iheb_amri/Videos/AR mobile test 2/.utmp/RelWithDebInfo/5e575s56/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/iheb_amri/Videos/AR mobile test 2/.utmp/RelWithDebInfo/5e575s56/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/iheb_amri/Videos/AR mobile test 2/.utmp/RelWithDebInfo/5e575s56/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/iheb_amri/Videos/AR mobile test 2/.utmp/RelWithDebInfo/5e575s56/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

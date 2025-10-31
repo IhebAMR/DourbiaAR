@@ -1,0 +1,10 @@
+# ninja log v5
+2	2224	1757690743795911490	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	feb9f5f989bed96c
+1	2273	1757690743850916154	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e6e15b944d992895
+1	2801	1757690744378960874	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	3fb38dd555b0f7af
+3	2830	1757690744408963414	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	8fca801d9cf075ee
+1	3043	1757690744621981445	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	f6b9cc0e1f991c80
+6	3595	1757690745170027810	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	81a053e87b0b4848
+2	4083	1757690745643067779	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	6af5e5d9d5ee4f6e
+0	4480	1757690746049102080	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e52b3bbf76d550bb
+4481	4625	1757690746198114648	/home/iheb_amri/Downloads/AR mobile test 2/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5w4q1u4f/obj/armeabi-v7a/libgame.so	9004e440cafca292

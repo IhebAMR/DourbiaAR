@@ -1,0 +1,1 @@
+C:\Users\adem\AR mobile test 2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\Debug\2i47c565\obj\arm64-v8a

@@ -1,0 +1,1 @@
+C:\Users\adem\AR mobile test 2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\6l4i712d\obj\arm64-v8a
